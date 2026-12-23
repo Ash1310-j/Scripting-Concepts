@@ -1,0 +1,80 @@
+body {
+    background-color: antiquewhite;
+    font-family: Arial;
+    text-align: center;
+}
+
+/* Table styling */
+table {
+    margin: auto;
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+caption{
+height:50px;
+width:auto;
+font-size: 30px;
+}
+
+th{
+ border: 1px solid black;
+    padding: 12px;
+ background-color:aqua;
+}
+ td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+/* Heading blink effect */
+.blink {
+    color: red;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Hover effect */
+td:hover {
+    background-color: yellow;
+    font-size:20px;
+    text-decoration: underline;
+}
+th:hover {
+    background-color: red;
+    font-size:20px;
+    text-decoration: underline;
+}
+
+
+
+
+/* Popup effect */
+.popup {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.popup .popuptext {
+    visibility: hidden;
+    background-color: black;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+/* Show popup on hover */
+.popup:hover .popuptext {
+    visibility: visible;
+}
